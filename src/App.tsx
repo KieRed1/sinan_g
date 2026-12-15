@@ -12,6 +12,7 @@ import {
   X,
 } from 'lucide-react';
 import {
+  HERO_PRINTER_IMAGE,
   HERO_SLIDES,
   Lang,
   PORTFOLIO_ITEMS,
@@ -415,7 +416,7 @@ export default function App() {
             <div className="lg:col-span-6 relative">
               <div className="relative rounded-2xl lg:rounded-l-[120px] lg:rounded-r-2xl overflow-hidden border border-[#C89B48]/45 shadow-2xl bg-[#1D040B] aspect-[16/10] sm:aspect-[16/10]">
                 <img
-                  src="/src/assets/images/hero_printer_sinan_logo_1797326073764.jpg"
+                  src={HERO_PRINTER_IMAGE}
                   alt={currentSlide.imageAlt[lang]}
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover object-center transition-opacity duration-300"
@@ -665,7 +666,7 @@ export default function App() {
           <div className="lg:col-span-4">
             <div className="relative rounded-2xl overflow-hidden border border-[#C89B48]/45 shadow-md bg-[#2E0913] aspect-[16/10] lg:aspect-[16/10]">
               <img
-                src="/assets/images/about_storefront.png"
+                src="./assets/images/about_storefront.png"
                 alt="Sinan Graphics and Printing Press storefront in Dilla"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"

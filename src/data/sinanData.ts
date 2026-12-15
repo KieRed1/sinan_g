@@ -1,3 +1,8 @@
+import heroPrinterLogoImg from '../assets/images/hero_printer_sinan_logo_1797326073764.jpg';
+import cardEmblemCleanImg from '../assets/images/sinan_card_emblem_clean_1797321055788.jpg';
+
+export const HERO_PRINTER_IMAGE = heroPrinterLogoImg;
+
 export type Lang = 'en' | 'am';
 
 export type ServiceId =
@@ -347,7 +352,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       en: 'Matte black soft-touch finish · Custom S-monogram gold foil stamp · Precision cut',
       am: 'ማት ጥቁር ሽፋን · ልዩ የወርቅ ፎይል ህትመት · ከፍተኛ ጥራት',
     },
-    image: '/src/assets/images/sinan_card_emblem_clean_1797321055788.jpg',
+    image: cardEmblemCleanImg,
     featured: true,
     serviceId: 'graphic-design',
   },
@@ -364,7 +369,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       en: '250gsm satin art stock · Metallic gold & charcoal branding · Precision tri-fold',
       am: '250gsm ሳቲን ወረቀት · የወርቅና ጥቁር ብራንዲንግ · ትክክለኛ ባለ ሶስት እጥፍ ህትመት',
     },
-    image: '/assets/aistudio/Sinan_Graphics_Luxury_Tri-Fold_Brochure_22722038.png',
+    image: './assets/aistudio/Sinan_Graphics_Luxury_Tri-Fold_Brochure_22722038.png',
     featured: true,
     serviceId: 'printing-services',
   },
@@ -381,7 +386,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       en: 'Full-color large-format composition · Custom Amharic display typography · UV gloss print',
       am: 'ባለሙሉ ቀለም ሰፊ ዲዛይን · የአማርኛ ታይፖግራፊ · UV ግሎስ ህትመት',
     },
-    image: '/assets/aistudio/Screenshot__14__80e1f350.png',
+    image: './assets/aistudio/Screenshot__14__80e1f350.png',
     fit: 'contain',
     featured: true,
     serviceId: 'banner-design',
@@ -399,7 +404,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       en: 'Vibrant wide-format output · High-density color calibration · Durable vinyl roll',
       am: 'ደማቅ ሰፊ ህትመት · ከፍተኛ የቀለም ጥራት · ጠንካራ ቪኒል',
     },
-    image: '/assets/images/portfolio_roses.png',
+    image: './assets/images/portfolio_roses.png',
     featured: true,
     serviceId: 'banner-design',
   },
@@ -416,7 +421,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       en: 'Burgundy & metallic gold fascia signage · Cooperative print studio in Dilla',
       am: 'በርገንዲ እና የወርቅ ታፔላ · በዲላ የሚገኘው የህብረት ስራ ማተሚያ ቤት',
     },
-    image: '/assets/images/about_storefront.png',
+    image: './assets/images/about_storefront.png',
     featured: false,
     serviceId: 'banner-design',
   },
@@ -433,7 +438,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       en: 'Wide-format color print · High-resolution logo reproduction · Event-ready finish',
       am: 'ሰፊ ባለቀለም ህትመት · ከፍተኛ ጥራት ያለው የሎጎ ህትመት · ለዝግጅቶች ዝግጁ',
     },
-    image: '/src/assets/images/hero_printer_sinan_logo_1797326073764.jpg',
+    image: heroPrinterLogoImg,
     featured: false,
     serviceId: 'banner-design',
   },

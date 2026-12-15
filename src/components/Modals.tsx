@@ -683,7 +683,7 @@ export const AboutModal: React.FC<{
       <div className="space-y-5">
         <div className="overflow-hidden rounded-xl border border-[#C89B48]/35">
           <img
-            src="/assets/images/about_storefront.png"
+            src="./assets/images/about_storefront.png"
             alt="Sinan Graphics and Printing Press in Dilla, Ethiopia"
             referrerPolicy="no-referrer"
             className="w-full h-44 object-cover"
