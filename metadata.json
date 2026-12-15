@@ -1,0 +1,6 @@
+{
+  "name": "Sinan Graphics & Printing Press",
+  "description": "High-quality printing, graphic design, large-format banners, and document preparation solutions in Dilla, Ethiopia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

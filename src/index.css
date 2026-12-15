@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif-display: "Playfair Display", "Noto Sans Ethiopic", Georgia, serif;
+  --font-sans-body: "Plus Jakarta Sans", "Noto Sans Ethiopic", system-ui, -apple-system, sans-serif;
+
+  --color-burgundy-950: #24060E;
+  --color-burgundy-900: #360B17;
+  --color-burgundy-800: #4A1120;
+  --color-burgundy-700: #63192D;
+
+  --color-ivory-50: #FBF6EF;
+  --color-ivory-100: #F7EFE5;
+  --color-ivory-200: #EFE2D2;
+
+  --color-gold-300: #EED59F;
+  --color-gold-400: #DFB96E;
+  --color-gold-500: #C89B48;
+  --color-gold-600: #9E7328;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans-body);
+    background-color: #F7EFE5;
+    color: #2B0A12;
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif-display);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F5DFAC 0%, #D9AE5B 48%, #B98735 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-pill-btn {
+  background: linear-gradient(180deg, #E8CA8C 0%, #CFA04E 100%);
+  box-shadow: 0 4px 14px rgba(24, 4, 10, 0.35), inset 0 1px 0 rgba(255, 245, 220, 0.5);
+}
+
+.gold-pill-btn:hover {
+  background: linear-gradient(180deg, #F0D59B 0%, #D9AC5B 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
